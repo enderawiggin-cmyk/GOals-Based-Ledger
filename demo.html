@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e28">
+  <meta name="robots" content="noindex">
+  <title>Sample household · The Goals Ledger</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./demo.css">
+  <script src="./icons.js" defer></script>
+  <script src="./model.js" defer></script>
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the ledger</a>
+  <aside>
+    <div class="brand"><img width="34" height="34" src="./assets/mark.svg" alt=""><a href="./index.html">The Goals Ledger</a></div>
+    <p class="cap section-label">Sample household</p>
+    <nav aria-label="Ledger sections">
+      <button data-tab="overview"><span data-icon="layout-dashboard"></span>Overview</button>
+      <button data-tab="goals"><span data-icon="book-open"></span>Goals</button>
+      <button data-tab="reviews"><span data-icon="calendar-check"></span>Reviews <b id="due-count"></b></button>
+      <button data-tab="questions"><span data-icon="messages-square"></span>Questions</button>
+      <button data-tab="history"><span data-icon="clock"></span>History</button>
+    </nav>
+    <div class="rail-foot">
+      <div class="rule"><span data-icon="feather"></span></div>
+      <p id="storage" role="status"></p>
+      <button data-act="reset"><span data-icon="rotate-ccw"></span>Restore sample</button>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <div class="warning"><span><strong>Fictional sample</strong> · Keep personal and account details out of this demo.</span><button data-act="reset">Restore sample</button></div>
+    <header>
+      <div><div class="cap" id="today"></div><h1 id="heading"></h1></div>
+      <button id="create" class="primary"></button>
+    </header>
+    <section id="page" aria-labelledby="heading"></section>
+    <noscript>Enable JavaScript to use the sample ledger.</noscript>
+  </main>
+  <dialog id="editor" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
